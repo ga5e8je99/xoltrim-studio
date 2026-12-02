@@ -135,8 +135,8 @@ function layout() {
     markGroup.position.set(5.9, -0.35, -3.4); markGroup.scale.setScalar(0.78);
     rings.position.copy(markGroup.position); rings.scale.setScalar(0.78);
   } else {
-    markGroup.position.set(0, 3.9, -3.0); markGroup.scale.setScalar(0.44);
-    rings.position.copy(markGroup.position); rings.scale.setScalar(0.44);
+    markGroup.position.set(0, 2.9, -3.0); markGroup.scale.setScalar(0.4);
+    rings.position.copy(markGroup.position); rings.scale.setScalar(0.4);
   }
 }
 layout();
