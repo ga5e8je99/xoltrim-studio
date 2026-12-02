@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xoltrim — Digital Studio</title>
+<meta name="description" content="Xoltrim is a digital studio for web, mobile and brand. One team from first sketch to launch.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/hex-favicon-64.png">
+<link rel="apple-touch-icon" href="assets/hex-favicon-512.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav-logo" href="#top" aria-label="Xoltrim home">
+    <img src="assets/hex-logo-on-dark.svg" alt="Xoltrim" width="150" height="49">
+  </a>
+  <nav class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+  </nav>
+  <a class="btn btn-small" href="#contact">Start a project</a>
+  <button class="nav-burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow reveal">Xoltrim · Digital Studio</p>
+      <h1 class="reveal d1">We build digital<br>products that <em>stand&nbsp;out</em>.</h1>
+      <p class="hero-sub reveal d2">Web, mobile and brand, designed and engineered by one team, from first sketch to launch.</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn" href="#contact">Start a project</a>
+        <a class="btn btn-ghost" href="#work">See the work</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <p class="eyebrow">What we do</p>
+    <h2>Four crafts, one team.</h2>
+    <div class="grid cards">
+      <article class="card tilt">
+        <div class="card-num">01</div>
+        <h3>Web Development</h3>
+        <p>Fast, modern websites and web apps. Clean code, real performance budgets, built to grow.</p>
+        <ul><li>Next.js &amp; React</li><li>E-commerce</li><li>Dashboards &amp; APIs</li></ul>
+      </article>
+      <article class="card tilt">
+        <div class="card-num">02</div>
+        <h3>Mobile Apps</h3>
+        <p>iOS and Android apps that feel native and stay maintainable, shipped from a single codebase.</p>
+        <ul><li>Flutter &amp; React Native</li><li>Push, payments, offline</li><li>Store launch</li></ul>
+      </article>
+      <article class="card tilt">
+        <div class="card-num">03</div>
+        <h3>UI/UX Design</h3>
+        <p>Interfaces that are clear before they are pretty. Research, flows, prototypes, design systems.</p>
+        <ul><li>Product design</li><li>Design systems</li><li>Prototyping</li></ul>
+      </article>
+      <article class="card tilt">
+        <div class="card-num">04</div>
+        <h3>Brand Identity</h3>
+        <p>Names, marks and kits that survive contact with the real world, from favicon to billboard.</p>
+        <ul><li>Logo &amp; wordmark</li><li>Brand kits</li><li>Guidelines</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section section-alt">
+    <p class="eyebrow">Selected work</p>
+    <h2>Concept projects from the studio.</h2>
+    <div class="grid work">
+      <article class="work-card tilt">
+        <div class="work-thumb t1"><div class="thumb-hex"></div></div>
+        <div class="work-meta"><h3>Fintech dashboard</h3><p>Web app · UI/UX</p></div>
+      </article>
+      <article class="work-card tilt">
+        <div class="work-thumb t2"><div class="thumb-hex"></div></div>
+        <div class="work-meta"><h3>E-commerce app</h3><p>Mobile · Development</p></div>
+      </article>
+      <article class="work-card tilt">
+        <div class="work-thumb t3"><div class="thumb-hex"></div></div>
+        <div class="work-meta"><h3>Brand system</h3><p>Identity · Guidelines</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section">
+    <p class="eyebrow">How we work</p>
+    <h2>Sketch to launch in four moves.</h2>
+    <ol class="steps">
+      <li><span>1</span><h3>Discover</h3><p>We pin down the goal, the user and what success looks like before a pixel moves.</p></li>
+      <li><span>2</span><h3>Design</h3><p>Flows, wireframes and a visual direction you sign off on, not a surprise at the end.</p></li>
+      <li><span>3</span><h3>Build</h3><p>Weekly demos while we build. You watch it grow, we keep the code clean.</p></li>
+      <li><span>4</span><h3>Launch</h3><p>Deploy, measure, iterate. We stay on after launch day, not just until it.</p></li>
+    </ol>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="contact-box">
+      <h2>Have something to build?</h2>
+      <p>Tell us what you are making. We reply within one business day.</p>
+      <a class="btn btn-big" href="mailto:xoltrim.studio@gmail.com">xoltrim.studio@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <img src="assets/hex-logo-on-dark.svg" alt="Xoltrim" width="120" height="39">
+  <p>© <span id="year"></span> Xoltrim. Digital studio.</p>
+</footer>
+
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.js"}}</script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
